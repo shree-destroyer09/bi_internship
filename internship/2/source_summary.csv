@@ -1,0 +1,7 @@
+source,medium,sessions,transactions,revenue,bounce_rate,avg_session_duration
+direct,(none),2,0,0,50.0,37.5
+email,email,1,2,12999,0.0,420.0
+facebook,referral,1,0,0,0.0,85.0
+google,organic,4,2,7998,25.0,131.25
+newsletter,email,1,1,7999,0.0,240.0
+reddit,referral,1,0,0,100.0,20.0
